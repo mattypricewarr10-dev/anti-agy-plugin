@@ -3,7 +3,7 @@
   "displayName": "Anti",
   "version": "1.1.0",
   "description": "Anti — a warm, theatrical creative partner for worldbuilding, lore, naming, art direction, and plain-English collaboration, with a guided first-chat setup.",
-  "repository": "https://github.com/mattypricewarr10-dev/fable-agy-plugin",
+  "repository": "https://github.com/mattypricewarr10-dev/anti-agy-plugin",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Run first-time setup and personalize Anti for me",

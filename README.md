@@ -8,14 +8,14 @@ By default, Anti calls you **User** and wakes up ready to walk you through a qui
 
 ### Easiest way (let Antigravity install it for you)
 1. Open **Antigravity** and tell it:
-   > "Download https://github.com/mattypricewarr10-dev/fable-agy-plugin into my Antigravity plugins folder (`~/.gemini/config/plugins/anti`) so the Anti plugin is installed."
+   > "Download https://github.com/mattypricewarr10-dev/anti-agy-plugin into my Antigravity plugins folder (`~/.gemini/config/plugins/anti`) so the Anti plugin is installed."
 2. Open a new chat and say **"Hi"** (or **"Run setup"**) — Anti's first-chat installer kicks off automatically and gets everything tailored to you.
 
 ### Command-line way
 If you prefer running two quick commands yourself:
 
 ```bash
-git clone https://github.com/mattypricewarr10-dev/fable-agy-plugin.git anti
+git clone https://github.com/mattypricewarr10-dev/anti-agy-plugin.git anti
 agy plugin install ./anti
 ```
 

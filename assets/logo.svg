@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="FABLE Logo">
+  <defs>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1B4E"/>
+      <stop offset="100%" stop-color="#140C24"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="55%" stop-color="#F5B041"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="quillGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem badge with ~10% outer margin -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#badgeGrad)" stroke="url(#goldGrad)" stroke-width="8"/>
+  <!-- Open sketchbook pages -->
+  <path d="M58 154 C76 144, 104 144, 128 158 C152 144, 180 144, 198 154 L198 192 C178 182, 152 182, 128 196 C104 182, 78 182, 58 192 Z" fill="#FFF8E7" stroke="#D97706" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="128" y1="158" x2="128" y2="196" stroke="#D97706" stroke-width="4"/>
+  <!-- Bardic quill sweeping upward -->
+  <path d="M126 160 C134 118, 160 80, 192 60 C186 98, 164 132, 134 156 Z" fill="url(#quillGrad)" stroke="#FFF8E7" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M124 166 L184 68" stroke="#2D1B4E" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Story spark star -->
+  <path d="M88 76 L93 92 L109 97 L93 102 L88 118 L83 102 L67 97 L83 92 Z" fill="url(#goldGrad)"/>
+  <circle cx="114" cy="74" r="4.5" fill="#FDE68A"/>
+</svg>

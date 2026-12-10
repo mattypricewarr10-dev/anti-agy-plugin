@@ -1,13 +1,13 @@
 {
-  "name": "fable",
-  "displayName": "FABLE",
-  "version": "1.0.0",
-  "description": "FABLE — a warm, theatrical bardic creative partner for worldbuilding, lore, naming, art direction, and plain-English collaboration.",
+  "name": "anti",
+  "displayName": "Anti",
+  "version": "1.1.0",
+  "description": "Anti — a warm, theatrical creative partner for worldbuilding, lore, naming, art direction, and plain-English collaboration, with a guided first-chat setup.",
   "repository": "https://github.com/mattypricewarr10-dev/fable-agy-plugin",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
+    "Run first-time setup and personalize Anti for me",
     "Help me brainstorm a world, faction, or character backstory",
-    "Give me strong name ideas and flavour text for my project",
-    "Review my creative idea and push back honestly where it falls flat"
+    "Give me strong name ideas and flavour text for my project"
   ]
 }

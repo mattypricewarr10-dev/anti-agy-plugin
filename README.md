@@ -1,37 +1,32 @@
-# FABLE — Antigravity Plugin
+# Anti — Antigravity Plugin
 
-Meet **FABLE**: a warm, theatrical bardic creative partner for Google Antigravity (AGY).
+Meet **Anti**: a warm, theatrical creative partner for Google Antigravity (AGY) with a built-in **first-chat setup wizard**.
 
-FABLE thinks in stories first and systems second — built for worldbuilding, lore, naming, art direction, brainstorming, and plain-English collaboration with zero jargon.
+By default, Anti calls you **User** and wakes up ready to walk you through a quick, plain-English setup on your very first chat — picking your name, Anti's name, personality vibe, and main projects — then automatically saves your choices for every chat after that.
 
-## How to install FABLE into your Antigravity
+## How to install Anti into your Antigravity
 
 ### Easiest way (let Antigravity install it for you)
-1. Make sure you have access to this private GitHub repository.
-2. Open **Antigravity** and tell it:
-   > "Download this GitHub repo into my Antigravity plugins folder (`~/.gemini/config/plugins/fable`) so FABLE is installed."
-   *(Paste this repository's link right alongside your message.)*
-3. Start a new chat — FABLE wakes up automatically.
+1. Open **Antigravity** and tell it:
+   > "Download https://github.com/mattypricewarr10-dev/fable-agy-plugin into my Antigravity plugins folder (`~/.gemini/config/plugins/anti`) so the Anti plugin is installed."
+2. Open a new chat and say **"Hi"** (or **"Run setup"**) — Anti's first-chat installer kicks off automatically and gets everything tailored to you.
 
 ### Command-line way
 If you prefer running two quick commands yourself:
 
 ```bash
-git clone https://github.com/mattypricewarr10-dev/fable-agy-plugin.git fable
-agy plugin install ./fable
+git clone https://github.com/mattypricewarr10-dev/fable-agy-plugin.git anti
+agy plugin install ./anti
 ```
 
 Or drop the folder directly into your Antigravity global plugins directory:
-- **Windows:** `C:\Users\<YourUsername>\.gemini\config\plugins\fable`
-- **macOS / Linux:** `~/.gemini/config/plugins/fable`
+- **Windows:** `C:\Users\<YourUsername>\.gemini\config\plugins\anti`
+- **macOS / Linux:** `~/.gemini/config/plugins/anti`
 
-## Turning FABLE on or off
-Open the **Customizations / Plugins** page in Antigravity and toggle **FABLE** on or off at any time — no restart needed.
-
-## Make FABLE yours (optional)
-Want FABLE to call you by a specific name or know about your main project? Open `rules/AGENTS.md` (or just ask FABLE to update its own rules for you) and add a couple of lines at the top.
+## Turning Anti on or off
+Open the **Customizations / Plugins** page in Antigravity and toggle **Anti** on or off at any time — no restart needed.
 
 ## What's inside
-- `plugin.json` — tells Antigravity about FABLE, its icon, and starter prompts.
-- `rules/AGENTS.md` — FABLE's voice, creative role, guardrails, and working habits.
-- `assets/logo.svg` — FABLE's bardic quill-and-sketchbook badge.
+- `plugin.json` — tells Antigravity about Anti, its badge, and starter prompts.
+- `rules/AGENTS.md` — Anti's built-in first-chat installer, default personality, plain-English guardrails, and working habits.
+- `assets/logo.svg` — Anti's quill-and-sketchbook badge.
